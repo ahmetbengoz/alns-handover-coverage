@@ -1,0 +1,7 @@
+handover_sites,batches,states,incomplete_before,missed_batch_events_before,incomplete_after,missed_batch_events_after,added_visits
+2,3,108,75,162,0,0,96
+2,6,2916,2171,8748,0,0,2884
+3,4,2048,1640,4096,0,0,2496
+3,6,32768,27688,98304,0,0,45264
+4,4,10000,8383,20000,0,0,13856
+4,6,250000,222279,750000,0,0,413984

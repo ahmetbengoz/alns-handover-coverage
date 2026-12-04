@@ -1,0 +1,4 @@
+route,makespan,robot_wait,served,unserved
+A-B-C-D,21,0,4,0
+A-D,11,0,2,2
+A-D-B-C,21,0,4,0
